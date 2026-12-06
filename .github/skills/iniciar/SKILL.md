@@ -22,8 +22,9 @@ entender o pedido e obter aprovação.
    adequadas e deixe o usuário escolher.
 5. Apresente uma proposta de arquivos e conteúdo da memória. Use os modelos de
    `templates/` na raiz ou, na instalação global, em
-   `$COPILOT_HOME/manual-copilot/templates/` (por padrão `~/.copilot/`). Peça
-   aprovação antes de criar ou substituir.
+   `$COPILOT_HOME/manual-copilot/templates/` (por padrão `~/.copilot/`). Use
+   `templates/AGENTS.projeto.md` como base para criar `AGENTS.md` na raiz do projeto.
+   Se já houver instruções, proponha uma mesclagem em vez de substituir.
 6. Prepare `.copilot/memoria/{projeto,preferencias,decisoes,estado,diario}.md` e
    instruções específicas do projeto somente após aprovação. Não gere código de
    produto ao inicializar um projeto novo.
